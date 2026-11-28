@@ -249,6 +249,35 @@ je `\end{thebibliography}` stajao iza prve stavke pa se Gabriel citirao kao [0],
 „Debeyeva” u naslovu. Tekst još nije unesen u Overleaf, a izgled u Overleafu nije provjeren.
 Sarin pregled i zajednički prolaz nisu provedeni, a slajdovi A10 nisu dio tog PDF-a.
 
+**Dopuna 2026-11-28, večer:** prema Lovrinoj izjavi tekst 5.2 i 8.1, slike i reference niti A
+uneseni su u Overleaf i s Lovrine strane su gotovi. Ovaj zapis izgled u Overleafu ne
+provjerava. Nije zabilježeno je li unesen i neobavezni ispravak literatura/literatura.tex.
+
+Slajdovi A10 usklađeni su s rukopisom i spremljeni izvan repozitorija, u novu mapu
+slajdovi-a10-2026-11-28, zajedno sa slikama. Starija inačica ostaje nepromijenjena. Na
+računalu je pronađena samo inačica od 2026-11-25 (SHA-256 `53fd7f1e…`), pa je ona polazište.
+Inačica od 2026-11-26 nije pronađena. Promjene:
+
+- oznake kao u rukopisu: čvor $s_k$ za $k=1,\dots,N$, korak $m$ ($\delta_m$, $q_m$, $d^{(m)}$),
+  težine $w_k$, $D=\operatorname{diag}(\sqrt{w_k})$, $C_{kj}$, čvorni polinom $p_\lambda$ i
+  imaginarna jedinica $\mathrm{i}$;
+- statusi `poles_settled` i `poles_and_denominator_settled`, minus u $\Lambda-\varphi e^T$ i
+  napomena da L1 piše plus;
+- brojke iz 8.1: 188 od 320 ustaljenih slučajeva nakon 7–57 koraka umjesto ranijih 7–84
+  koraka; ustaljenje u svih pet skupina do $r=15$ (`vf_log`) odnosno $r=19$ (`quadvf_band`); šum na pragu od $r=17$; uvjetovanost krvi
+  $5{,}2$–$7{,}6\cdot10^7$;
+- 57 naziva i 55 disperzivnih tkiva s 41 skupom parametara, kao u poglavlju 2;
+- primjer krvi navodi `20261125T091152576258Z-z1_blood`, kao rukopis, umjesto lokalno
+  ponovljenog `20261125T161808718583Z-z1_blood`;
+- slike `fig_putanja` i `fig_raspon` iz `20261128T151040646704Z-figures_a7`, iste kao u
+  rukopisu.
+
+**nit-a-slajdovi.tex**: 13 slajdova, SHA-256
+`f8fe97dec126712aff2b60c72f3a98d9719b160266df7a590c7db56c6910940f`. Kompilira se lokalnim
+pdflatexom (TeX Live 2023) bez upozorenja i preljeva. Slajdovi nisu uneseni u zajedničku
+prezentaciju. Sarini slajdovi B10 nisu pronađeni na Lovrinu računalu. Sarin pregled nije
+proveden.
+
 Poglavlja: problem i podaci, model tkiva, izvod VF-a, premještanje polova, konvergencija. Svaki
 broj i slika imaju identifikator pokretanja. Slajdovi prate ista poglavlja.
 
