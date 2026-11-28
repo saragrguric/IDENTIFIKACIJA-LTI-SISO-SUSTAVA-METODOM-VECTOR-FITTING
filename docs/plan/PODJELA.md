@@ -107,6 +107,11 @@ Najvažnije ovisnosti:
 
 ## Zajednički zadaci
 
+**Dopuna 2026-11-28:** prema Lovrinoj izjavi tim neće provoditi probnu obranu (Z6) ni ostale
+zajedničke zadatke Z koji su još otvoreni. Sarina potvrda nije zabilježena. Opisi ispod
+ostaju kao zapis plana. Provedeni su Z0, Z2 i reprodukcija niti B iz Z4
+([zapis Z4](../izvodi/z4-reprodukcija-b.md)). Z1 i Z3 nisu održani.
+
 ### Z0: dogovor
 
 Sudjeluju oboje. Prijedlozi odluka nalaze se u [prijedlogu za Z0](Z0_PRIJEDLOG.md).
