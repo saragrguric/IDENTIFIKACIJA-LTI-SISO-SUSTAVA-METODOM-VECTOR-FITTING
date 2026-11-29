@@ -153,3 +153,12 @@ izričitu uputu člana smije odobriti i spojiti PR pod računom tog člana. Odob
 da na uputu člana nakon njegova pregleda ispunjava točku 2. Odbačena mogućnost „AI odobrenje
 ili uspješan CI kao dovoljan uvjet” i dalje vrijedi za samostalan AI pregled i odobrenja bot
 računa.
+
+
+## Dodatak 2026-11-29: odobreno spajanje README-ja i mape materijala bez pregleda
+
+Lovro je nakon zahtjeva za uređivanje README-ja i pripremu zajedničke mape za rad i
+prezentaciju izričito uputio: „pošto je to čista tehnikalija odma mergeaj”. Iznimka vrijedi
+samo za PR #36 s grane `lovro/readme-i-materijali`. Ne bilježi Sarin pregled niti mijenja
+pravilo za buduće PR-ove; CI i ostale provjere moraju proći. Dnevna provjera i njezin test
+bilježe taj točan par broja i grane.

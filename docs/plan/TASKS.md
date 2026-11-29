@@ -26,8 +26,10 @@ raspored ili podjela pojedinih područja među članovima.
 
 Prema Lovrinoj uputi README je preuređen kao uvod za čitatelje, a zajednička
 [mapa materijala](../../materijali/README.md) pripremljena je za objavu rada i prezentacije
-iz Overleafa. PDF dokumenti još nisu dodani; završna objava ostaje dio T6. Provjeravaju se
-poveznice i završne provjere repozitorija.
+iz Overleafa. PDF dokumenti još nisu dodani; završna objava ostaje dio T6. Provjera
+dokumentacije nema upozorenja; prolaze 49 testova alata, 323 numerička testa i Ruff. Jedan
+test podataka nije pokrenut jer lokalna Gabrielova tablica nije preuzeta. Lovrina uputa
+za spajanje bez dodatnog pregleda za PR #36 zabilježena je u dodatku ADR-0002.
 
 ## Preostali zadaci niti B, 2026-11-25
 

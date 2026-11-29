@@ -30,8 +30,8 @@
      odobrenje daje osobno ili uputom svom AI alatu (ADR-0007).
      Zabilježite stvarni zajednički prolaz ako je održan i neriješena pitanja.
      Nemojte unaprijed upisivati ničije odobrenje ili razumijevanje. Konkretne korisnički
-     odobrene iznimke dokumentiraju se u dodacima zapisa ADR-0002; zabilježene su samo
-     iznimke za PR #1, PR #2 i PR #3, a svi ostali PR-ovi slijede uobičajeno pravilo. -->
+     odobrene iznimke za točne parove broja PR-a i grane dokumentiraju se u dodacima
+     zapisa ADR-0002; svi ostali PR-ovi slijede uobičajeno pravilo. -->
 
 - Član tima koji pregledava:
 - Pitanja / naknadni zadaci:

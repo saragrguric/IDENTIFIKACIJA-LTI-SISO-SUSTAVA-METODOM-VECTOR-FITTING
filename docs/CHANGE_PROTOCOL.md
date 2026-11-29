@@ -88,7 +88,7 @@ za predaju već postoje. Njihovo je trenutačno stanje zabilježeno u `docs/plan
 8. Koristite predložak PR-a. Prije spajanja pribavite odobrenje drugog člana dvočlanog tima,
    koje on daje osobno ili izričitom uputom svom AI alatu nakon vlastitog pregleda (ADR-0007),
    osim za konkretne PR-ove s izričito zabilježenim korisničkim iznimkama u dodacima zapisa
-   ADR-0002; zasad su zabilježene iznimke za PR #1, PR #2 i PR #3. Riješite nalaze i ponovno
+   ADR-0002 za točne parove broja PR-a i grane. Riješite nalaze i ponovno
    pokrenite samo provjere pogođene naknadnim izmjenama.
 
 ## 5. Završna provjera
