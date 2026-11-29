@@ -22,6 +22,13 @@ Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
 [podjeli rada](PODJELA.md#z0-dogovor). Ovo je redoslijed ovisnosti, a ne vremenski
 raspored ili podjela pojedinih područja među članovima.
 
+## README i mapa materijala, 2026-11-29
+
+Prema Lovrinoj uputi README je preuređen kao uvod za čitatelje, a zajednička
+[mapa materijala](../../materijali/README.md) pripremljena je za objavu rada i prezentacije
+iz Overleafa. PDF dokumenti još nisu dodani; završna objava ostaje dio T6. Provjeravaju se
+poveznice i završne provjere repozitorija.
+
 ## Preostali zadaci niti B, 2026-11-25
 
 Lovro je odlučio da **B5, B6, B7 i B8 ostaju Sari**, radi ravnomjerne raspodjele posla. To su

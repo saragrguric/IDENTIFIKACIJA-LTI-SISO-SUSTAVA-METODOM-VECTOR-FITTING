@@ -133,7 +133,8 @@ Trenutačna i planirana struktura opisane su u [tijeku rada](docs/plan/PIPELINE.
 Područja: `src/` za višekratno upotrebljiv Python kod, `tests/` za numeričke provjere,
 `experiments/` za ponovljiva izvođenja i `data/` za opis i pripremu lokalnih ulaza; planiran je
 `results/` za rezultate. Stvaraj ih kada imaju koristan sadržaj. Seminar i prezentaciju pišemo u Overleafu,
-izvan ovog repozitorija. Istraživanje u bilježnici mora se povezati s ponovljivim izvođenjem.
+izvan ovog repozitorija; završne verzije objavit će se u zajedničkoj mapi
+[materijali](materijali/README.md). Istraživanje u bilježnici mora se povezati s ponovljivim izvođenjem.
 
 - Pristupne podatke i osobne postavke ne spremaj u Git. Zasad nije potreban API ključ.
 - Sirova preuzimanja, izmjereni ili simulirani frekvencijski odzivi, modeli prostora stanja i
