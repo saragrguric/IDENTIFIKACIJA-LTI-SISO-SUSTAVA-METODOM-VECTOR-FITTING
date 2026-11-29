@@ -16,7 +16,8 @@ README.md                           uvod u projekt, materijali, dokumentacija i 
 pyproject.toml                      paket vfdebye, ovisnosti, postavke pytesta i ruffa
 uv.lock                             zaključane verzije ovisnosti
 materijali/
-  README.md                         mjesto za završni rad i prezentaciju iz Overleafa
+  README.md                         poveznice na rad i prezentaciju iz Overleafa
+  rad.pdf                           uređeni pisani seminar
 src/
   vfdebye/                          višekratno upotrebljiva Python implementacija
     gabriel.py                      tablica parametara, provjera ulaza, ε(s) i H(s)
@@ -100,8 +101,8 @@ podataka, inačicu metode ni format dokumenta. Numeričko okruženje (Python 3.1
 CI na Linuxu i Windowsu) odlučeno je u
 [ADR-0006](adr/0006-choose-python-environment.md) i uvedeno u zadatku A1. Seminar i prezentacija
 pišu se u Overleafu, izvan repozitorija; slike i tablice u njih se prenose iz `results/` zajedno
-s identifikatorom pokretanja. Završne verzije rada i prezentacije objavit će se u
-[zajedničkoj mapi materijala](../../materijali/README.md); PDF dokumenti još nisu dodani.
+s identifikatorom pokretanja. [Pisani rad](../../materijali/rad.pdf) dostupan je kao PDF u
+[zajedničkoj mapi materijala](../../materijali/README.md); prezentacija još nije dodana.
 Provjerite integraciju s aplikacijom prije tvrdnje da je Codex završni hook aktivan.
 
 ## Provjere dostupne pri postavljanju
