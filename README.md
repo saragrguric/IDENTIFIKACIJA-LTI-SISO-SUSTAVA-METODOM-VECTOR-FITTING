@@ -25,9 +25,10 @@ model, pripremu tablice i njezina ograničenja.
 
 ## Rad, prezentacija i rezultati
 
-**Pisani rad i prezentacija izrađuju se u Overleafu. Završne verzije bit će objavljene na
-GitHubu u zajedničkoj mapi [materijali](materijali/).** Mapa je pripremljena; dokumenti još
-nisu dodani.
+**[Pročitaj pisani rad (PDF)](materijali/rad.pdf).**
+
+Rad i prezentacija izrađuju se u Overleafu. PDF rada dostupan je u zajedničkoj mapi
+[materijali](materijali/); prezentacija će biti dodana naknadno.
 
 Matematička razrada, implementacija i zapisi eksperimenata dostupni su u repozitoriju:
 

@@ -162,3 +162,12 @@ prezentaciju izričito uputio: „pošto je to čista tehnikalija odma mergeaj�
 samo za PR #36 s grane `lovro/readme-i-materijali`. Ne bilježi Sarin pregled niti mijenja
 pravilo za buduće PR-ove; CI i ostale provjere moraju proći. Dnevna provjera i njezin test
 bilježe taj točan par broja i grane.
+
+
+## Dodatak 2026-11-29: odobrena objava PDF-a rada i ažuriranje README-ja bez pregleda
+
+Lovro je zatražio objavu uređenog rada samo u PDF formatu te zatim izričito uputio
+„odma merge” i „i updateaj readme”. Iznimka vrijedi samo za PR #37 s grane
+`lovro/objava-pdf-rada`, koji dodaje PDF i usklađuje poveznice i dokumentaciju o objavi.
+Ne bilježi Sarin pregled niti mijenja pravilo za buduće PR-ove. CI i ostale provjere moraju
+proći; dnevna provjera i njezin test bilježe točan par broja PR-a i grane.

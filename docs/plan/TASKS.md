@@ -15,12 +15,21 @@ zajednički.
 | T3 | Dogovoriti inačicu metode, uzorkovanje, red i plan eksperimenata | T1, T2 | Prijedlog Z2 prihvaćen bez izmjena 2026-11-25 (ADR-0008); plan zaključan nakon razvojnih kriterija B5 (dodatak ADR-0008), opseg B5/B7 smanjen (dodatak ADR-0008) |
 | T4 | Implementirati i provjeriti dogovorenu inačicu VF-a u Pythonu | T3 | Postoje samostalni LS korak, premještanje i refleksija polova te završni reziduali; puna petlja A4 provjerena je na sintetičkim sustavima i razvojnim skupinama (A7), a ne čeka usporedbu s B1 (odluka 2026-11-25); preostaje Sarin pregled |
 | T5 | Provesti eksperimente koji omogućuju reprodukciju rezultata i protumačiti ih | T4, priprema podataka | Razvojno pokretanje A7 i razvojni pokusi B5 provedeni 2026-11-25; razvojni kriteriji ispunjeni, plan zaključan; završni pokus B6 proveden (zapis B6); B7 u smanjenom opsegu (zapis B7) |
-| T6 | Sastaviti pisani seminar i prezentaciju | Od T1 nadalje; konačni rezultati iz T5 | Pripremljen teorijski nacrt A8 za Overleaf; rezultati, pregled i završno usklađivanje otvoreni |
+| T6 | Sastaviti pisani seminar i prezentaciju | Od T1 nadalje; konačni rezultati iz T5 | PDF uređenog rada objavljen u materijali/rad.pdf; prezentacija i zajednički završni pregled otvoreni |
 | T7 | Reproducirati konačne rezultate i zajedno uvježbati cjelovito objašnjenje | T5, T6 | Otvoreno |
 
 Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
 [podjeli rada](PODJELA.md#z0-dogovor). Ovo je redoslijed ovisnosti, a ne vremenski
 raspored ili podjela pojedinih područja među članovima.
+
+## Objava PDF-a rada, 2026-11-29
+
+Prema Lovrinoj uputi dodan je [uređeni rad u PDF-u](../../materijali/rad.pdf) i ažurirane su
+poveznice u README-jima i kazalu. LaTeX izvor nije objavljen. PDF ima 40 stranica, uključuje
+sažetak i zaključak, a zasebno poglavlje rasprave uklonjeno je. Pri pripremi su provjereni
+kompilacija, reference i izgled, uz sačuvane tablične brojke i slike. Prezentacija i zajednički
+završni pregled ostaju otvoreni. Lovro je izričito odobrio odmah spojiti PR #37; iznimka za
+njegovu granu zapisana je u dodatku ADR-0002.
 
 ## README i mapa materijala, 2026-11-29
 
