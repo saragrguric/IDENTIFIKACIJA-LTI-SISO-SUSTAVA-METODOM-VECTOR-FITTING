@@ -22,6 +22,15 @@ Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
 [podjeli rada](PODJELA.md#z0-dogovor). Ovo je redoslijed ovisnosti, a ne vremenski
 raspored ili podjela pojedinih područja među članovima.
 
+## README i mapa materijala, 2026-11-29
+
+Prema Lovrinoj uputi README je preuređen kao uvod za čitatelje, a zajednička
+[mapa materijala](../../materijali/README.md) pripremljena je za objavu rada i prezentacije
+iz Overleafa. PDF dokumenti još nisu dodani; završna objava ostaje dio T6. Provjera
+dokumentacije nema upozorenja; prolaze 49 testova alata, 323 numerička testa i Ruff. Jedan
+test podataka nije pokrenut jer lokalna Gabrielova tablica nije preuzeta. Lovrina uputa
+za spajanje bez dodatnog pregleda za PR #36 zabilježena je u dodatku ADR-0002.
+
 ## Preostali zadaci niti B, 2026-11-25
 
 Lovro je odlučio da **B5, B6, B7 i B8 ostaju Sari**, radi ravnomjerne raspodjele posla. To su

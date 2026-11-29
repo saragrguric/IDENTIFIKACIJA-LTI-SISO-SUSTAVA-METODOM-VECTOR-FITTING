@@ -86,6 +86,7 @@ class FindingsTests(unittest.TestCase):
         recorded = frozenset({
             (1, "codex/seminar-workflow"), (2, "codex/course-name"), (3, "lovro/ai-attribution"),
             (5, "lovro/podjela-zadataka"), (6, "lovro/tema-i-podjela"),
+            (36, "lovro/readme-i-materijali"),
         })
         self.assertEqual(daily.AUTHORIZED_REVIEW_EXCEPTIONS, recorded)
         for number, branch in sorted(recorded):

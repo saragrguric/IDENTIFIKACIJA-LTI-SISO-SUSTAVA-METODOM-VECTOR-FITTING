@@ -11,6 +11,8 @@ Pravila: [AGENTS.md](../AGENTS.md). Uvod u projekt: [README.md](../README.md).
 
 ## Projekt i istraživanje
 
+- [Rad i prezentacija](../materijali/README.md): mjesto za objavu završnih verzija iz Overleafa.
+
 - [Projekt](plan/PROJECT.md): opseg, predaja, zajedničko razumijevanje i otvorene odluke.
 - [Zadaci](plan/TASKS.md): etape, ovisnosti, stanje i dokazi dovršenosti.
 - [Metodologija](plan/METHODOLOGY.md): matematička razrada, provjera implementacije i eksperimenti.

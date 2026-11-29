@@ -71,7 +71,9 @@ nikad ne ispunjavaju pravilo ljudskog pregleda. Dnevna provjera ne može potvrdi
 Lovro je 2026-10-28 izričito odobrio spajanje bez Sarina pregleda za početni PR #1 iz
 `codex/seminar-workflow` i za upis naziva kolegija u PR-u #2 iz `codex/course-name`, a
 2026-10-29 za pravilo autorstva u PR-u #3 iz `lovro/ai-attribution`. Dodaci zapisa ADR-0002
-bilježe te upute, a `AUTHORIZED_REVIEW_EXCEPTIONS` u `tools/daily_check.py` prepoznaje samo te
+bilježe te upute, iznimke za PR-ove #5 i #6 od 2026-11-07 te iznimku za tehničko uređivanje
+README-ja i mape materijala u PR-u #36 s grane `lovro/readme-i-materijali` od 2026-11-29.
+`AUTHORIZED_REVIEW_EXCEPTIONS` u `tools/daily_check.py` prepoznaje samo te
 točne parove broja i grane, bez tvrdnje da je postojalo ljudsko odobrenje. Iznimka ne obuhvaća druge PR-ove, pad
 CI-ja ni izravne commitove. Iznimke referentnog projekta ne vrijede ovdje.
 

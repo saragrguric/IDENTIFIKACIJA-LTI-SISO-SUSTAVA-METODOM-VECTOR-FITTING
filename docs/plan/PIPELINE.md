@@ -10,11 +10,13 @@ Ovo stablo ručno održavajte usklađenim; stablo u bloku koda nije zamjena za p
 ```text
 AGENTS.md                           jedinstveni izvor pravila repozitorija
 CLAUDE.md                           @AGENTS.md
-README.md                           svrha, tim, trenutačno stanje i naredbe
+README.md                           uvod u projekt, materijali, dokumentacija i pokretanje
 .gitignore
 .python-version                     Python 3.12 za uv
 pyproject.toml                      paket vfdebye, ovisnosti, postavke pytesta i ruffa
 uv.lock                             zaključane verzije ovisnosti
+materijali/
+  README.md                         mjesto za završni rad i prezentaciju iz Overleafa
 src/
   vfdebye/                          višekratno upotrebljiva Python implementacija
     gabriel.py                      tablica parametara, provjera ulaza, ε(s) i H(s)
@@ -98,7 +100,8 @@ podataka, inačicu metode ni format dokumenta. Numeričko okruženje (Python 3.1
 CI na Linuxu i Windowsu) odlučeno je u
 [ADR-0006](adr/0006-choose-python-environment.md) i uvedeno u zadatku A1. Seminar i prezentacija
 pišu se u Overleafu, izvan repozitorija; slike i tablice u njih se prenose iz `results/` zajedno
-s identifikatorom pokretanja.
+s identifikatorom pokretanja. Završne verzije rada i prezentacije objavit će se u
+[zajedničkoj mapi materijala](../../materijali/README.md); PDF dokumenti još nisu dodani.
 Provjerite integraciju s aplikacijom prije tvrdnje da je Codex završni hook aktivan.
 
 ## Provjere dostupne pri postavljanju

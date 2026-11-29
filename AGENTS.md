@@ -107,7 +107,9 @@ kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezult
   naziva kolegija u PR-u #2 s grane `codex/course-name`, a 2026-10-29 za pravilo autorstva u
   PR-u #3 s grane `lovro/ai-attribution`. Lovro je 2026-11-07 izričito odobrio spajanje bez
   Sarina pregleda za izbor teme i podjelu na niti u PR-u #6 s grane `lovro/tema-i-podjela` i za
-  podjelu rada u PR-u #5 s grane `lovro/podjela-zadataka`, čije commitove PR #6 sadrži. To su
+  podjelu rada u PR-u #5 s grane `lovro/podjela-zadataka`, čije commitove PR #6 sadrži.
+  Lovro je 2026-11-29 odobrio spajanje tehničkog uređivanja README-ja i mape materijala u
+  PR-u #36 s grane `lovro/readme-i-materijali` bez Sarina pregleda. To su
   iznimke samo za navedene parove broja i grane; ostali PR-ovi slijede redovno pravilo.
 - AI alati rade commit/push, otvaraju, odobravaju i spajaju PR-ove, otvaraju issuee, objavljuju
   preglede/komentare ili šalju poruke samo uz korisnikovo ovlaštenje za tu radnju (ADR-0007). Ovlaštenje ostaje valjano unutar
@@ -133,7 +135,8 @@ Trenutačna i planirana struktura opisane su u [tijeku rada](docs/plan/PIPELINE.
 Područja: `src/` za višekratno upotrebljiv Python kod, `tests/` za numeričke provjere,
 `experiments/` za ponovljiva izvođenja i `data/` za opis i pripremu lokalnih ulaza; planiran je
 `results/` za rezultate. Stvaraj ih kada imaju koristan sadržaj. Seminar i prezentaciju pišemo u Overleafu,
-izvan ovog repozitorija. Istraživanje u bilježnici mora se povezati s ponovljivim izvođenjem.
+izvan ovog repozitorija; završne verzije objavit će se u zajedničkoj mapi
+[materijali](materijali/README.md). Istraživanje u bilježnici mora se povezati s ponovljivim izvođenjem.
 
 - Pristupne podatke i osobne postavke ne spremaj u Git. Zasad nije potreban API ključ.
 - Sirova preuzimanja, izmjereni ili simulirani frekvencijski odzivi, modeli prostora stanja i
