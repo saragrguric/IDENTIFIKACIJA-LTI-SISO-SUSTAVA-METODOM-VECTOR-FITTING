@@ -171,3 +171,13 @@ Lovro je zatražio objavu uređenog rada samo u PDF formatu te zatim izričito u
 `lovro/objava-pdf-rada`, koji dodaje PDF i usklađuje poveznice i dokumentaciju o objavi.
 Ne bilježi Sarin pregled niti mijenja pravilo za buduće PR-ove. CI i ostale provjere moraju
 proći; dnevna provjera i njezin test bilježe točan par broja PR-a i grane.
+
+
+## Dodatak 2026-11-30: objava skraćenog PDF-a u nastavku odobrenog spajanja
+
+U ovom je razgovoru Lovro za objavu PDF-a rada izričito uputio „odma merge”. Nakon
+pripreme skraćene verzije zatražio je „upload na git to”. Ranije ovlaštenje za neposredno
+spajanje objave istog rada primjenjuje se i na ovu zamjenu PDF-a. Ovaj zapis ograničava
+iznimku na PR #38 s grane `lovro/skraceni-pdf-rada`; ne bilježi Sarin pregled niti opću
+iznimku za buduće promjene. CI i ostale provjere moraju proći. Točan par broja PR-a i grane
+zabilježen je u dnevnoj provjeri i njezinu testu.

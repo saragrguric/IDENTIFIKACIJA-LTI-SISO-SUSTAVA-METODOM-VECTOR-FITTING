@@ -111,8 +111,10 @@ kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezult
   Lovro je 2026-11-29 odobrio spajanje tehničkog uređivanja README-ja i mape materijala u
   PR-u #36 s grane `lovro/readme-i-materijali` bez Sarina pregleda. Istoga dana odobrio je
   objavu PDF-a rada i ažuriranje README-ja u PR-u #37 s grane `lovro/objava-pdf-rada`
-  bez dodatnog pregleda. To su
-  iznimke samo za navedene parove broja i grane; ostali PR-ovi slijede redovno pravilo.
+  bez dodatnog pregleda. U nastavku iste objave 2026-11-30 ovlaštenje za neposredno
+  spajanje primjenjuje se na zamjenu skraćenim PDF-om u PR-u #38 s grane
+  `lovro/skraceni-pdf-rada`. To su iznimke samo za navedene parove broja i grane; ostali
+  PR-ovi slijede redovno pravilo.
 - AI alati rade commit/push, otvaraju, odobravaju i spajaju PR-ove, otvaraju issuee, objavljuju
   preglede/komentare ili šalju poruke samo uz korisnikovo ovlaštenje za tu radnju (ADR-0007). Ovlaštenje ostaje valjano unutar
   dogovorenog opsega; ne traži ga ponovno za već odobrenu radnju. Lokalne promjene koje se mogu
