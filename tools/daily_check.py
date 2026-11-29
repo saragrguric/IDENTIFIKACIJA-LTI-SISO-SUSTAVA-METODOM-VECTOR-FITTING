@@ -47,6 +47,7 @@ AUTHORIZED_REVIEW_EXCEPTIONS: frozenset[tuple[int, str]] = frozenset({
     (6, "lovro/tema-i-podjela"),
     (36, "lovro/readme-i-materijali"),
     (37, "lovro/objava-pdf-rada"),
+    (38, "lovro/skraceni-pdf-rada"),
 })
 
 
