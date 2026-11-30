@@ -13,13 +13,13 @@ Konkretne vrijednosti nalaze se u [prihvaćenom planu Z2](Z2_PRIJEDLOG.md): poja
 logaritamski početni polovi na 10 MHz–10 GHz (dodatak ADR-0008 nakon A7; fiksni polovi i na
 1 kHz–100 GHz kao dodatna referentna metoda), četiri usporedbe, zaustavljanje i kontrolno
 vrednovanje. QuadVF se prilagođava pojasu bez parametra $L$ i rubnih redaka iz (3.4), pa raspon
-$L$ iz ranijih odjeljaka ovog plana nije primjenjiv na primarnu usporedbu. Plan se zaključava
-nakon razvojnih kriterija iz B5; dotad se doradbe rade samo na razvojnom skupu i bilježe.
-Nijedna postavka još nije primijenjena u završnom eksperimentu.
+$L$ iz ranijih odjeljaka ovog plana nije primjenjiv na primarnu usporedbu. Plan je zaključan
+nakon razvojnih kriterija iz B5 (dodatak ADR-0008). Završni pokus
+i njegova ograničenja opisani su u [zapisu B6](../izvodi/b6-najmanji-red.md), a
+neovisno ponavljanje u [zapisu Z4](../izvodi/z4-reprodukcija-b.md).
 
-Postojeći izvodi A3/A5 i most prema B2 preneseni su u prvi teorijski nacrt A8 za Overleaf,
-izvan repozitorija. [Zapis predaje A8](A8_NACRT.md) navodi sadržaj i otvorene provjere.
-Nacrt ne potvrđuje odluke Z2, rezultate, Sarin pregled ni zajedničko razumijevanje.
+Izvodi A3/A5 i most prema B2 ugrađeni su u [objavljeni seminar](../../materijali/rad.pdf).
+Povijest pripreme rukopisa ostaje u [zadacima](TASKS.md) i [planu niti A](podjela/a-lovro.md).
 
 ## 1. Oznake i model
 

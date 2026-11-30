@@ -24,10 +24,10 @@ odobrila određeni skup podataka, inačicu metode ili pregled tijeka rada.
 
 | Stavka | Obvezni sadržaj | Trenutačno stanje |
 |---|---|---|
-| Pisani seminar | Motivacija, detaljna matematika, algoritam, podaci i metodologija, eksperimenti, interpretacija, ograničenja i literatura | Planiran na hrvatskom; format i opseg otvoreni |
+| Pisani seminar | Motivacija, detaljna matematika, algoritam, podaci i metodologija, eksperimenti, interpretacija, ograničenja i literatura | [Objavljen PDF od 36 stranica](../../materijali/rad.pdf); izvor u Overleafu |
 | Prezentacija | Povezano objašnjenje istog modela, metode, rezultata i zaključaka | Planirana na hrvatskom; format i trajanje otvoreni |
-| Python kod | Dogovorena inačica VF-a, smislene provjere i dokumentirano pokretanje koje omogućuje reprodukciju rezultata | Planirano; inačica metode, uzorkovanje i ovisnosti otvoreni |
-| Rezultati | Numerički rezultati i nalazi u domeni s jasnim podrijetlom, slike i tablice te iskreno navedena ograničenja | Planirano; eksperimenti nisu provedeni |
+| Python kod | Dogovorena inačica VF-a, smislene provjere i dokumentirano pokretanje koje omogućuje reprodukciju rezultata | Implementirano i provjereno; postavke u ADR-0008, okruženje u ADR-0006 |
+| Rezultati | Numerički rezultati i nalazi u domeni s jasnim podrijetlom, slike i tablice te iskreno navedena ograničenja | Provedeni razvojni i završni pokusi B5–B7; [neovisna reprodukcija Z4](../izvodi/z4-reprodukcija-b.md) |
 
 ## Razumijevanje cijelog projekta
 
@@ -55,7 +55,7 @@ Stvarna pitanja i preostale nejasnoće zabilježiti u zadatku ili primopredaji. 
 poticaj je za stvarni razgovor, a ne dokaz da se razgovor održao. Svaka osoba potvrđuje vlastito
 razumijevanje; AI alat to ne može potvrditi umjesto nje.
 
-## Još otvorene odluke
+## Dogovorene postavke i preostali posao
 
 - Opseg i trajanje seminara i prezentacije te kriteriji ocjenjivanja, koje utvrđuje
   nastavnik. Izlaganje i predaja svih materijala su 2026-12-01 (prema Lovrinoj izjavi od 2026-11-25). Seminar i prezentaciju pišemo u Overleafu, izvan ovog repozitorija; [PDF rada](../../materijali/rad.pdf) dostupan je u [mapi materijala](../../materijali/README.md), a prezentacija će biti dodana naknadno.
@@ -67,12 +67,13 @@ razumijevanje; AI alat to ne može potvrditi umjesto nje.
   ([ADR-0008](adr/0008-accept-z2-experiment-plan.md)). Temu smatramo prihvatljivom i ne tražimo prethodnu potvrdu nastavnika.
 - Postavke metode: VF i QuadVF uspoređuju se s referentnom metodom fiksnih polova. Težine,
   čvorovi, prilagodba kvadrature pojasu bez parametra $L$, redovi, početni polovi, zrcaljenje,
-  rješavač, izostanak regularizacije i kriterij zaustavljanja prihvaćeni su u ADR-0008. Otvoreno
-  je samo ono što prihvaćeni plan ostavlja razvojnim provjerama B5 prije zaključavanja.
+  rješavač, izostanak regularizacije i kriterij zaustavljanja prihvaćeni su u ADR-0008. Plan je zaključan nakon
+  razvojnih provjera B5 (dodatak ADR-0008).
 - Unos Sarina probnog koda u repozitorij i ponovno pokretanje probnog pokusa.
 - Referentna bibliotečna implementacija. Python 3.12, ovisnosti i uv odlučeni su u ADR-0006, a
   provodi ih zadatak A1.
-- Prikladna referentna metoda, metrike domene i opseg eksperimenata.
+- Referentna metoda, metrike i opseg eksperimenata prihvaćeni su u ADR-0008;
+  [zapis B6](../izvodi/b6-najmanji-red.md) donosi završne rezultate i ograničenja.
 - Potvrda GitHub identiteta: repozitorij je pod računom `saragrguric`, a Lovro radi kao
   `LRazum`.
 - Dostupnost zaštite grana na GitHubu te povjerenje i aktivacija hookova na pojedinom računalu.
@@ -82,9 +83,9 @@ povezane dokumente. Postavljanje tijeka rada ne donosi te odluke.
 
 ## Granice opsega
 
-Vector fitting za SISO sustave središnja je metoda. QuadVF, SobVF, RegVF i formulacija za
-šumne podatke inačice su i proširenja iz rada, a nisu obvezne implementacije dok ih tim ne
-odabere. IRKA je u radu referentna metoda za usporedbu; njezina implementacija nije zahtjev.
+Vector fitting za SISO sustave središnja je metoda. QuadVF prilagođen konačnom pojasu dio je
+prihvaćene usporedbe. SobVF, RegVF i formulacija za šumne podatke proširenja su iz rada izvan
+dogovorenog opsega. IRKA je u radu referentna metoda za usporedbu; njezina implementacija nije zahtjev.
 MIMO sustavi i Loewnerov okvir izvan su opsega rada (rad ih spominje kao srodne pristupe ili
 buduće smjerove) i nisu projektni zahtjev. Trenutačno nisu potrebni web-proizvod, postupak
 objave aplikacije ni produkcijska usluga.

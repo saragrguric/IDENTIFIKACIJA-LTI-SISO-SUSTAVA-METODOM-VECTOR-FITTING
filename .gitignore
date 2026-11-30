@@ -41,6 +41,15 @@ dist/
 *.snm
 *.vrb
 
+# Local exports, previews and editor backups
+/output/
+/tmp/
+/overleaf*/
+*.zip
+*.bak
+*.swp
+*~
+
 # Operating system
 .DS_Store
 Thumbs.db

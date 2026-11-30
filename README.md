@@ -4,6 +4,9 @@ Seminarski projekt **Sare i Lovre** iz kolegija **Matematičko modeliranje i zna
 računanje**. Projekt povezuje matematički izvod metode vector fitting (VF), implementaciju
 u Pythonu i primjenu na modeliranje dielektričnih svojstava ljudskih tkiva.
 
+**[Pisani rad (PDF)](materijali/rad.pdf)** · [Rezultati](docs/izvodi/b6-najmanji-red.md) ·
+[Dokumentacija](docs/INDEX.md)
+
 ## Problem i pristup
 
 Gabrielov Cole–Coleov model opisuje ovisnost permitivnosti tkiva o frekvenciji. U ovom
@@ -24,8 +27,6 @@ povezuje izvor s izvodima u projektu, a [opis podataka](data/README.md) objašnj
 model, pripremu tablice i njezina ograničenja.
 
 ## Rad, prezentacija i rezultati
-
-**[Pročitaj pisani rad (PDF)](materijali/rad.pdf).**
 
 Rad i prezentacija izrađuju se u Overleafu. PDF rada dostupan je u zajedničkoj mapi
 [materijali](materijali/); prezentacija će biti dodana naknadno.

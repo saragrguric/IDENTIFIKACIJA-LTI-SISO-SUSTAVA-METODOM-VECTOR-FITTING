@@ -76,6 +76,8 @@ README-ja i mape materijala u PR-u #36 s grane `lovro/readme-i-materijali` od 20
 Istoga dana Lovro je odobrio objavu PDF-a rada i ažuriranje README-ja u PR-u #37 s grane
 `lovro/objava-pdf-rada` bez dodatnog pregleda. Nastavak ovlaštenja za zamjenu istog rada
 skraćenim PDF-om zabilježen je 2026-11-30 za PR #38 s grane `lovro/skraceni-pdf-rada`.
+Istoga dana Lovro je izričito odobrio neposredno spajanje tehničkog uređenja repozitorija
+u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
 `AUTHORIZED_REVIEW_EXCEPTIONS` u `tools/daily_check.py` prepoznaje samo te
 točne parove broja i grane, bez tvrdnje da je postojalo ljudsko odobrenje. Iznimka ne obuhvaća druge PR-ove, pad
 CI-ja ni izravne commitove. Iznimke referentnog projekta ne vrijede ovdje.

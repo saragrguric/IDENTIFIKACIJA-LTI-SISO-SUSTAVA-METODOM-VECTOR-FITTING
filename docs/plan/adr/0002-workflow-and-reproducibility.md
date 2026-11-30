@@ -181,3 +181,12 @@ spajanje objave istog rada primjenjuje se i na ovu zamjenu PDF-a. Ovaj zapis ogr
 iznimku na PR #38 s grane `lovro/skraceni-pdf-rada`; ne bilježi Sarin pregled niti opću
 iznimku za buduće promjene. CI i ostale provjere moraju proći. Točan par broja PR-a i grane
 zabilježen je u dnevnoj provjeri i njezinu testu.
+
+
+## Dodatak 2026-11-30: odobreno spajanje tehničkog uređenja repozitorija
+
+Lovro je nakon otvaranja PR-a #39 izričito uputio „mozes i merge odma jer se radio o
+tehnikalijama”. Iznimka vrijedi samo za PR #39 s grane `lovro/uredjenje-repozitorija`,
+koji uklanja zastarjele materijale i uređuje dokumentaciju. Ne bilježi Sarin pregled niti
+mijenja pravilo za buduće PR-ove. CI i ostale provjere moraju proći. Točan par broja PR-a
+i grane zabilježen je u dnevnoj provjeri i njezinu testu.

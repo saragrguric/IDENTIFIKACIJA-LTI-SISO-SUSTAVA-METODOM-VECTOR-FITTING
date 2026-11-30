@@ -63,13 +63,11 @@ docs/
     Z0_PRIJEDLOG.md                 prijedlozi odluka za sastanak Z0
     Z2_PRIJEDLOG.md                 plan eksperimenata Z2, prihvaćen u ADR-0008
     Z1_PROLAZ.md                    vodič i zapis za zajednički prolaz Z1
-    A8_NACRT.md                     predaja teorijskog nacrta za Overleaf izvan repozitorija
     podjela/                        osobni planovi niti A i B
     METHODOLOGY.md                  matematički i eksperimentalni plan
     PIPELINE.md                     ova datoteka
     AI_REVIEW.md                    nalazi, dnevna provjera i postupak pregleda
     adr/                            zapisi odluka
-    prijedlog-tema/                 izvještaj s prijedlogom tema i načina rada (LaTeX i PDF)
   research/
     LITERATURE.md                   bibliografski podaci, odjeljci izvora i bilješke uz čitanje
 tools/

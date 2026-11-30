@@ -33,7 +33,8 @@ ADR-0004, a Python okruženje u
 2026-11-25 u [ADR-0008](docs/plan/adr/0008-accept-z2-experiment-plan.md): pojas 10 MHz–10 GHz,
 čvorovi i težine, redovi 1–32, početni polovi, zaustavljanje i vrednovanje. Izlaganje i predaja su **2026-12-01**.
 Primjer ili prijedlog metode ne pretvaraj u prihvaćenu odluku. Repozitorij sadrži tijek rada, planove, okruženje, model tkiva (`vfdebye.gabriel`),
-kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezultata na tkivima.
+kvadraturu, mjere, referentnu metodu, VF petlju (`vfdebye.vf`) i dokumentirane rezultate na tkivima
+u [zapisima eksperimenata](docs/INDEX.md).
 
 ## 2. Znanstvena i numerička pravila
 
@@ -113,7 +114,9 @@ kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezult
   objavu PDF-a rada i ažuriranje README-ja u PR-u #37 s grane `lovro/objava-pdf-rada`
   bez dodatnog pregleda. U nastavku iste objave 2026-11-30 ovlaštenje za neposredno
   spajanje primjenjuje se na zamjenu skraćenim PDF-om u PR-u #38 s grane
-  `lovro/skraceni-pdf-rada`. To su iznimke samo za navedene parove broja i grane; ostali
+  `lovro/skraceni-pdf-rada`. Lovro je 2026-11-30 izričito odobrio i neposredno spajanje
+  tehničkog uređenja repozitorija u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+  To su iznimke samo za navedene parove broja i grane; ostali
   PR-ovi slijede redovno pravilo.
 - AI alati rade commit/push, otvaraju, odobravaju i spajaju PR-ove, otvaraju issuee, objavljuju
   preglede/komentare ili šalju poruke samo uz korisnikovo ovlaštenje za tu radnju (ADR-0007). Ovlaštenje ostaje valjano unutar
@@ -133,7 +136,7 @@ kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezult
 
 Postoje upute, planska/istraživačka dokumentacija, alati tijeka rada, CI konfiguracije,
 lokalne završne provjere i Python okruženje s paketom `vfdebye`
-([ADR-0006](docs/plan/adr/0006-choose-python-environment.md)) i VF petljom, još bez rezultata na tkivima.
+([ADR-0006](docs/plan/adr/0006-choose-python-environment.md)), VF petljom i zapisima rezultata na tkivima.
 Trenutačna i planirana struktura opisane su u [tijeku rada](docs/plan/PIPELINE.md).
 
 Područja: `src/` za višekratno upotrebljiv Python kod, `tests/` za numeričke provjere,
