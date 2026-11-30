@@ -114,7 +114,9 @@ u [zapisima eksperimenata](docs/INDEX.md).
   objavu PDF-a rada i ažuriranje README-ja u PR-u #37 s grane `lovro/objava-pdf-rada`
   bez dodatnog pregleda. U nastavku iste objave 2026-11-30 ovlaštenje za neposredno
   spajanje primjenjuje se na zamjenu skraćenim PDF-om u PR-u #38 s grane
-  `lovro/skraceni-pdf-rada`. To su iznimke samo za navedene parove broja i grane; ostali
+  `lovro/skraceni-pdf-rada`. Lovro je 2026-11-30 izričito odobrio i neposredno spajanje
+  tehničkog uređenja repozitorija u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+  To su iznimke samo za navedene parove broja i grane; ostali
   PR-ovi slijede redovno pravilo.
 - AI alati rade commit/push, otvaraju, odobravaju i spajaju PR-ove, otvaraju issuee, objavljuju
   preglede/komentare ili šalju poruke samo uz korisnikovo ovlaštenje za tu radnju (ADR-0007). Ovlaštenje ostaje valjano unutar

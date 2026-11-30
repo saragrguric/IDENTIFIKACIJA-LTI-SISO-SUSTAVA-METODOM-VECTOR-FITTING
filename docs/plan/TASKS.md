@@ -30,6 +30,8 @@ vode na prethodnu reviziju u Gitu. Kazalo prvo izdvaja rad, rezultate i matemati
 a zatim suradnju i odluke. Usklađeni su zastarjeli opisi stanja u pravilima, opsegu i
 metodologiji; lokalni izvozi i privremene datoteke dodani su u pravila zanemarivanja.
 Zadatak ne mijenja znanstvene odluke, numerički kod, postavke pokusa ni rezultate.
+Lovro je zatim izričito odobrio neposredno spajanje PR-a #39 s grane
+`lovro/uredjenje-repozitorija`; iznimka je zabilježena u dodatku ADR-0002 i dnevnoj provjeri.
 
 ## Objava skraćenog PDF-a rada, 2026-11-30
 
