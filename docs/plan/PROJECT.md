@@ -24,7 +24,7 @@ odobrila određeni skup podataka, inačicu metode ili pregled tijeka rada.
 
 | Stavka | Obvezni sadržaj | Trenutačno stanje |
 |---|---|---|
-| Pisani seminar | Motivacija, detaljna matematika, algoritam, podaci i metodologija, eksperimenti, interpretacija, ograničenja i literatura | [Objavljen PDF od 36 stranica](../../materijali/rad.pdf); izvor u Overleafu |
+| Pisani seminar | Motivacija, detaljna matematika, algoritam, podaci i metodologija, eksperimenti, interpretacija, ograničenja i literatura | [Objavljen PDF od 37 stranica](../../materijali/rad.pdf); izvor u Overleafu |
 | Prezentacija | Povezano objašnjenje istog modela, metode, rezultata i zaključaka | Planirana na hrvatskom; format i trajanje otvoreni |
 | Python kod | Dogovorena inačica VF-a, smislene provjere i dokumentirano pokretanje koje omogućuje reprodukciju rezultata | Implementirano i provjereno; postavke u ADR-0008, okruženje u ADR-0006 |
 | Rezultati | Numerički rezultati i nalazi u domeni s jasnim podrijetlom, slike i tablice te iskreno navedena ograničenja | Provedeni razvojni i završni pokusi B5–B7; [neovisna reprodukcija Z4](../izvodi/z4-reprodukcija-b.md) |
