@@ -5,7 +5,7 @@
 ## Kontekst
 
 ADR-0001 ostavio je otvorenima primjenu, podatke, inačicu metode i uzorkovanje.
-[Prijedlog tema](../prijedlog-tema/prijedlog-tema-vf.pdf) od 2026-11-07 usporedio je HRTF-ove,
+[Prijedlog tema](https://github.com/saragrguric/IDENTIFIKACIJA-LTI-SISO-SUSTAVA-METODOM-VECTOR-FITTING/blob/98f48c5444779a162cc6657ffa256b0132a932e2/docs/plan/prijedlog-tema/prijedlog-tema-vf.pdf) od 2026-11-07 usporedio je HRTF-ove,
 impedancijske spektre litij-ionskih ćelija i FRF-ove kompozitne ploče. Lovro je zatim zatražio
 matematički lakšu temu od HRTF-a koja ispunjava iste uvjete. U razgovoru su predložena još dva
 kandidata: toplinski model višeslojnog zida i Debyejevi modeli ljudskih tkiva. Ni jedan od njih

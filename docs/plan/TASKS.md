@@ -22,6 +22,15 @@ Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
 [podjeli rada](PODJELA.md#z0-dogovor). Ovo je redoslijed ovisnosti, a ne vremenski
 raspored ili podjela pojedinih područja među članovima.
 
+## Uređenje repozitorija, 2026-11-30
+
+Prema Lovrinoj uputi uklonjeni su početni prijedlog neodabranih tema (PDF i LaTeX) te
+zaseban zapis prvog nacrta A8, koji je zamijenjen objavljenim seminarom. Povijesne poveznice
+vode na prethodnu reviziju u Gitu. Kazalo prvo izdvaja rad, rezultate i matematičke izvode,
+a zatim suradnju i odluke. Usklađeni su zastarjeli opisi stanja u pravilima, opsegu i
+metodologiji; lokalni izvozi i privremene datoteke dodani su u pravila zanemarivanja.
+Zadatak ne mijenja znanstvene odluke, numerički kod, postavke pokusa ni rezultate.
+
 ## Objava skraćenog PDF-a rada, 2026-11-30
 
 Prema Lovrinoj uputi [PDF rada](../../materijali/rad.pdf) zamijenjen je skraćenom verzijom:
@@ -164,7 +173,7 @@ Numerička implementacija nije mijenjana; novi testovi za sam prijedlog nisu dod
 
 ## A8: prvi teorijski nacrt, 2026-11-23
 
-Na grani `lovro/a8-nacrt` zabilježena je [predaja nacrta A8](A8_NACRT.md). Samostalan
+Na grani `lovro/a8-nacrt` zabilježena je [predaja nacrta A8](https://github.com/saragrguric/IDENTIFIKACIJA-LTI-SISO-SUSTAVA-METODOM-VECTOR-FITTING/blob/98f48c5444779a162cc6657ffa256b0132a932e2/docs/plan/A8_NACRT.md). Samostalan
 LaTeX izvor izvan repozitorija sadrži poglavlja o modelu i podacima, VF/SK izvodu,
 premještanju polova, realnosti, refleksiji i konvergenciji te vezu s kvadraturom i mjerama.
 Koristi postojeće izvode A3/A5/B2 i ne uvodi nove znanstvene izvore ni odluke Z2.
@@ -305,7 +314,7 @@ licenci, izvedivoj veličini, interpretaciji i evaluaciji. Objasniti po čemu se
 i podaci razlikuju od primjera korištenih u radu (modeli iz zbirke NICONET i modul ISS 1R). Tim odabire kandidata i
 bilježi odluku.
 
-[Prijedlog tema](prijedlog-tema/prijedlog-tema-vf.pdf) (2026-11-07) uspoređuje tri kandidata:
+[Prijedlog tema](https://github.com/saragrguric/IDENTIFIKACIJA-LTI-SISO-SUSTAVA-METODOM-VECTOR-FITTING/blob/98f48c5444779a162cc6657ffa256b0132a932e2/docs/plan/prijedlog-tema/prijedlog-tema-vf.pdf) (2026-11-07) uspoređuje tri kandidata:
 HRTF-ove iz skupa HUTUBS, impedancijske spektre litij-ionskih ćelija i FRF-ove kompozitne ploče.
 Isti su dan razmotreni i toplinski model zida te Debyejevi modeli ljudskih tkiva.
 

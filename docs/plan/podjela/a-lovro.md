@@ -175,7 +175,7 @@ početnih polova, slika putanja za seminar i Sarin pregled.
 ## A8 i A10: seminar i slajdovi niti A
 
 **Stanje 2026-11-23:** pripremljen je prvi teorijski LaTeX nacrt izvan repozitorija, za
-Overleaf; sadržaj, provjera i primopredaja opisani su u [zapisu A8](../A8_NACRT.md).
+Overleaf; sadržaj, provjera i primopredaja opisani su u [zapisu A8](https://github.com/saragrguric/IDENTIFIKACIJA-LTI-SISO-SUSTAVA-METODOM-VECTOR-FITTING/blob/98f48c5444779a162cc6657ffa256b0132a932e2/docs/plan/A8_NACRT.md).
 Rezultati A7, Sarin pregled, zajednički prolaz i završno usklađivanje ostaju otvoreni.
 Kompilaciju i izgled treba ponovno provjeriti kad ugrađeni kompajler može dohvatiti paket.
 

@@ -33,7 +33,8 @@ ADR-0004, a Python okruženje u
 2026-11-25 u [ADR-0008](docs/plan/adr/0008-accept-z2-experiment-plan.md): pojas 10 MHz–10 GHz,
 čvorovi i težine, redovi 1–32, početni polovi, zaustavljanje i vrednovanje. Izlaganje i predaja su **2026-12-01**.
 Primjer ili prijedlog metode ne pretvaraj u prihvaćenu odluku. Repozitorij sadrži tijek rada, planove, okruženje, model tkiva (`vfdebye.gabriel`),
-kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezultata na tkivima.
+kvadraturu, mjere, referentnu metodu, VF petlju (`vfdebye.vf`) i dokumentirane rezultate na tkivima
+u [zapisima eksperimenata](docs/INDEX.md).
 
 ## 2. Znanstvena i numerička pravila
 
@@ -133,7 +134,7 @@ kvadraturu, mjere, referentnu metodu i VF petlju (`vfdebye.vf`), još bez rezult
 
 Postoje upute, planska/istraživačka dokumentacija, alati tijeka rada, CI konfiguracije,
 lokalne završne provjere i Python okruženje s paketom `vfdebye`
-([ADR-0006](docs/plan/adr/0006-choose-python-environment.md)) i VF petljom, još bez rezultata na tkivima.
+([ADR-0006](docs/plan/adr/0006-choose-python-environment.md)), VF petljom i zapisima rezultata na tkivima.
 Trenutačna i planirana struktura opisane su u [tijeku rada](docs/plan/PIPELINE.md).
 
 Područja: `src/` za višekratno upotrebljiv Python kod, `tests/` za numeričke provjere,
