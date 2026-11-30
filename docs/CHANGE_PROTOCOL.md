@@ -25,7 +25,8 @@ Sve putanje zajedničke su Sari i Lovri. Zadatak može imati trenutačno zaduže
 nitko nije odgovoran isključivo za matematiku, kod ili eksperimente. Zadatke dijelite u male
 povezane cjeline, primjerice objašnjen izvod zajedno s njegovom numeričkom provjerom, te
 izmjenjujte autore i pregledavatelje. Drugi član tima pregledava svaki PR prije spajanja.
-AI pregled dodatna je potkrepa i nikad ne zamjenjuje taj pregled.
+AI pregled dodatna je potkrepa i nikad ne zamjenjuje taj pregled. Iznimke su izričito
+odobreni PR-ovi iz ADR-0002 te Sarina objava prezentacije u opsegu opisanom u nastavku.
 
 Prije nego što se neka etapa proglasi dovršenom, oba člana moraju moći objasniti pripadajući
 model, pretpostavke, algoritam, transformacije podataka i rezultate. Kratkim zajedničkim
@@ -88,7 +89,12 @@ za predaju već postoje. Njihovo je trenutačno stanje zabilježeno u `docs/plan
 8. Koristite predložak PR-a. Prije spajanja pribavite odobrenje drugog člana dvočlanog tima,
    koje on daje osobno ili izričitom uputom svom AI alatu nakon vlastitog pregleda (ADR-0007),
    osim za konkretne PR-ove s izričito zabilježenim korisničkim iznimkama u dodacima zapisa
-   ADR-0002 za točne parove broja PR-a i grane. Riješite nalaze i ponovno
+   ADR-0002 za točne parove broja PR-a i grane, te za Sarinu objavu prezentacije.
+   Od 2026-11-30 Sara (`saragrguric`) može odmah spojiti PR koji dodaje ili ažurira
+   materijali/prezentacija.pdf ili materijali/prezentacija.pptx, uz pripadajuće
+   poveznice i status objave u `README.md`, `materijali/README.md`, `docs/INDEX.md` i
+   `docs/plan/TASKS.md`, bez Lovrina reviewa ili novog odobrenja. Broj PR-a i grana nisu
+   unaprijed zadani; CI i ostale provjere moraju proći. Riješite nalaze i ponovno
    pokrenite samo provjere pogođene naknadnim izmjenama.
 
 ## 5. Završna provjera

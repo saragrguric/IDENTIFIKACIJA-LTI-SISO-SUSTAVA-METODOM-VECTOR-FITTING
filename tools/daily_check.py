@@ -50,6 +50,12 @@ AUTHORIZED_REVIEW_EXCEPTIONS: frozenset[tuple[int, str]] = frozenset({
     (38, "lovro/skraceni-pdf-rada"),
     (39, "lovro/uredjenje-repozitorija"),
 })
+# Lovro's scoped authorization, recorded in ADR-0002 on 2026-11-30.
+PRESENTATION_REVIEW_EXCEPTION_FROM = datetime(2026, 11, 30, tzinfo=timezone.utc)
+PRESENTATION_FILES = frozenset({"materijali/prezentacija.pdf", "materijali/prezentacija.pptx"})
+PRESENTATION_LINK_FILES = frozenset({
+    "README.md", "materijali/README.md", "docs/INDEX.md", "docs/plan/TASKS.md",
+})
 
 
 @dataclass(frozen=True)
@@ -153,6 +159,20 @@ def window_start(now: datetime) -> datetime:
     return max(now - timedelta(hours=LOOKBACK_HOURS), APPROVAL_REQUIRED_FROM)
 
 
+def authorized_presentation_merge(pr: dict) -> bool:
+    """Check Sara's scoped publication exception; never infer a human approval."""
+    if str((pr.get("author") or {}).get("login", "")).lower() != "saragrguric":
+        return False
+    if parse_time(pr["mergedAt"]) < PRESENTATION_REVIEW_EXCEPTION_FROM:
+        return False
+    files = pr.get("files") or []
+    # gh may truncate file lists: incomplete evidence must not waive review.
+    if not files or len(files) != pr.get("changedFiles"):
+        return False
+    paths = {item.get("path") for item in files}
+    return bool(paths & PRESENTATION_FILES) and paths <= PRESENTATION_FILES | PRESENTATION_LINK_FILES
+
+
 def unapproved_merge_problems(prs: list[dict], now: datetime) -> list[Problem]:
     """`prs` are PRs merged into main, with their author, merge time and reviews."""
     since = window_start(now)
@@ -161,8 +181,11 @@ def unapproved_merge_problems(prs: list[dict], now: datetime) -> list[Problem]:
         merged_at = parse_time(pr["mergedAt"])
         if merged_at < since:
             continue
-        # These exact exceptions waive review only; CI and direct-commit checks still apply.
-        if (pr["number"], pr.get("headRefName")) in AUTHORIZED_REVIEW_EXCEPTIONS:
+        # Exceptions waive review only; CI and direct-commit checks still apply.
+        if (
+            (pr["number"], pr.get("headRefName")) in AUTHORIZED_REVIEW_EXCEPTIONS
+            or authorized_presentation_merge(pr)
+        ):
             continue
         author = (pr.get("author") or {}).get("login")
         if author and human_approvers(pr) - {str(author).lower()}:
@@ -292,7 +315,7 @@ def fetch_merged_prs(since: datetime) -> list[dict]:
     out = gh(
         "pr", "list", "--state", "merged", "--base", "main", "--search",
         f"merged:>={since:%Y-%m-%d}", "--limit", "200", "--json",
-        "number,url,author,mergedAt,mergedBy,reviews,headRefName",
+        "number,url,author,mergedAt,mergedBy,reviews,headRefName,files,changedFiles",
     )
     return json.loads(out)
 

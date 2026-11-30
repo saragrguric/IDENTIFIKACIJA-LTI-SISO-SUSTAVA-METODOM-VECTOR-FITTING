@@ -107,6 +107,43 @@ class FindingsTests(unittest.TestCase):
                 other["headRefName"] = branch
                 self.assertEqual(len(daily.unapproved_merge_problems([other], NOW)), 1)
 
+    def test_sara_can_publish_presentation_without_review(self) -> None:
+        now = datetime(2026, 11, 30, 20, tzinfo=timezone.utc)
+        for path in ("materijali/prezentacija.pdf", "materijali/prezentacija.pptx"):
+            with self.subTest(path=path):
+                item = merged(40, [], at="2026-11-30T19:00:00Z")
+                item.update(author={"login": "saragrguric"}, changedFiles=2,
+                            files=[{"path": path}, {"path": "README.md"}])
+                self.assertEqual(daily.unapproved_merge_problems([item], now), [])
+                self.assertEqual(daily.human_approvers(item), set())
+
+    def test_presentation_exception_rejects_unrelated_or_incomplete_changes(self) -> None:
+        now = datetime(2026, 11, 30, 20, tzinfo=timezone.utc)
+        changes = (
+            {"author": {"login": "LRazum"}},
+            {"mergedAt": "2026-11-29T19:00:00Z"},
+            {"files": [{"path": "README.md"}], "changedFiles": 1},
+            {"files": [{"path": "materijali/prezentacija.pdf"}, {"path": "src/vfdebye/vf.py"}],
+             "changedFiles": 2},
+            {"changedFiles": 2},
+            {"changedFiles": None},
+            {"files": []},
+        )
+        for change in changes:
+            with self.subTest(change=change):
+                item = merged(40, [], at="2026-11-30T19:00:00Z")
+                item.update(author={"login": "saragrguric"}, changedFiles=1,
+                            files=[{"path": "materijali/prezentacija.pdf"}])
+                item.update(change)
+                self.assertEqual(len(daily.unapproved_merge_problems([item], now)), 1)
+
+    def test_merged_pr_fetch_includes_file_scope_evidence(self) -> None:
+        with patch.object(daily, "gh", return_value="[]") as github:
+            self.assertEqual(daily.fetch_merged_prs(NOW), [])
+        fields = github.call_args.args[-1].split(",")
+        self.assertIn("files", fields)
+        self.assertIn("changedFiles", fields)
+
     def test_authorized_review_exceptions_require_exact_pr_and_branch(self) -> None:
         exceptions = frozenset({(1, "codex/approved-task"), (2, "lovro/approved-task")})
         with patch.object(daily, "AUTHORIZED_REVIEW_EXCEPTIONS", exceptions):

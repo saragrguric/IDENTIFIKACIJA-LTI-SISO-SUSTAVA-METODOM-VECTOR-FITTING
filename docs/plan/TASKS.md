@@ -22,6 +22,13 @@ Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
 [podjeli rada](PODJELA.md#z0-dogovor). Ovo je redoslijed ovisnosti, a ne vremenski
 raspored ili podjela pojedinih područja među članovima.
 
+## Ovlaštenje za Sarinu objavu prezentacije, 2026-11-30
+
+Lovro je zatražio da Sara pri objavi prezentacije može odmah spojiti svoj PR bez reviewa.
+Iznimka za prezentaciju i pripadajuće poveznice zapisana je u `AGENTS.md` i dodatku
+ADR-0002 te usklađena s protokolom, predloškom PR-a i dnevnom provjerom. Objava prezentacije
+ostaje dio T6; ovlaštenje ne znači da je datoteka već dodana.
+
 ## Uređenje repozitorija, 2026-11-30
 
 Prema Lovrinoj uputi uklonjeni su početni prijedlog neodabranih tema (PDF i LaTeX) te

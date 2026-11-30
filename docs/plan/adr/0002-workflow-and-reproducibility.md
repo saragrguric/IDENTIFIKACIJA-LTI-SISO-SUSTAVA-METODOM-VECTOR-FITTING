@@ -190,3 +190,20 @@ tehnikalijama”. Iznimka vrijedi samo za PR #39 s grane `lovro/uredjenje-repozi
 koji uklanja zastarjele materijale i uređuje dokumentaciju. Ne bilježi Sarin pregled niti
 mijenja pravilo za buduće PR-ove. CI i ostale provjere moraju proći. Točan par broja PR-a
 i grane zabilježen je u dnevnoj provjeri i njezinu testu.
+
+
+## Dodatak 2026-11-30: Sarina objava prezentacije bez pregleda
+
+Lovro je izričito zatražio da Sara pri objavi prezentacije na GitHubu ne treba pregled
+drugog člana i da može odmah spojiti svoj PR u `main`. Ova iznimka dopunjuje točke 2 i 10:
+za Sarinu objavu prezentacije nije potrebno unaprijed odrediti broj PR-a ni granu.
+Sara (`saragrguric`) može bez Lovrina reviewa spojiti PR koji dodaje ili ažurira
+materijali/prezentacija.pdf ili materijali/prezentacija.pptx, uz pripadajuće poveznice
+i status objave u `README.md`, `materijali/README.md`, `docs/INDEX.md` i `docs/plan/TASKS.md`.
+U tim tekstovima iznimka obuhvaća samo promjene povezane s objavom prezentacije.
+
+Ovlaštenje vrijedi od 2026-11-30 i za naknadne objave prezentacije u tom opsegu.
+Spajanje ide kroz PR; CI i ostale provjere moraju proći. Zaštita grane na GitHubu nije
+promijenjena ovim zapisom. Dnevna provjera prepoznaje autoricu, datum i potpuni popis
+promijenjenih datoteka; sadržaj pripadajućih tekstualnih izmjena provjerava autorica.
+Ovo bilježi Lovrino ovlaštenje, a ne naknadno ljudsko odobrenje PR-a.

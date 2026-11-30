@@ -31,7 +31,11 @@
      Zabilježite stvarni zajednički prolaz ako je održan i neriješena pitanja.
      Nemojte unaprijed upisivati ničije odobrenje ili razumijevanje. Konkretne korisnički
      odobrene iznimke za točne parove broja PR-a i grane dokumentiraju se u dodacima
-     zapisa ADR-0002; svi ostali PR-ovi slijede uobičajeno pravilo. -->
+     zapisa ADR-0002. Od 2026-11-30 Sara (saragrguric) može odmah spojiti objavu ili
+     ažuriranje materijali/prezentacija.pdf ili materijali/prezentacija.pptx uz pripadajuće
+     poveznice i status u README.md, materijali/README.md, docs/INDEX.md i docs/plan/TASKS.md,
+     bez Lovrina reviewa i novog odobrenja; CI mora proći. Ostali PR-ovi slijede uobičajeno
+     pravilo. -->
 
 - Član tima koji pregledava:
 - Pitanja / naknadni zadaci:
