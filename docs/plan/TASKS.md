@@ -15,7 +15,7 @@ zajednički.
 | T3 | Dogovoriti inačicu metode, uzorkovanje, red i plan eksperimenata | T1, T2 | Prijedlog Z2 prihvaćen bez izmjena 2026-11-25 (ADR-0008); plan zaključan nakon razvojnih kriterija B5 (dodatak ADR-0008), opseg B5/B7 smanjen (dodatak ADR-0008) |
 | T4 | Implementirati i provjeriti dogovorenu inačicu VF-a u Pythonu | T3 | Postoje samostalni LS korak, premještanje i refleksija polova te završni reziduali; puna petlja A4 provjerena je na sintetičkim sustavima i razvojnim skupinama (A7), a ne čeka usporedbu s B1 (odluka 2026-11-25); preostaje Sarin pregled |
 | T5 | Provesti eksperimente koji omogućuju reprodukciju rezultata i protumačiti ih | T4, priprema podataka | Razvojno pokretanje A7 i razvojni pokusi B5 provedeni 2026-11-25; razvojni kriteriji ispunjeni, plan zaključan; završni pokus B6 proveden (zapis B6); B7 u smanjenom opsegu (zapis B7) |
-| T6 | Sastaviti pisani seminar i prezentaciju | Od T1 nadalje; konačni rezultati iz T5 | Skraćeni PDF rada objavljen u materijali/rad.pdf; prezentacija i zajednički završni pregled otvoreni |
+| T6 | Sastaviti pisani seminar i prezentaciju | Od T1 nadalje; konačni rezultati iz T5 | PDF rada (37 stranica) objavljen u materijali/rad.pdf; prezentacija i zajednički završni pregled otvoreni |
 | T7 | Reproducirati konačne rezultate i zajedno uvježbati cjelovito objašnjenje | T5, T6 | Otvoreno |
 
 Rok projekta je 2026-12-01 (prema Lovrinoj izjavi); prijedlog rasporeda je u
@@ -32,6 +32,14 @@ metodologiji; lokalni izvozi i privremene datoteke dodani su u pravila zanemariv
 Zadatak ne mijenja znanstvene odluke, numerički kod, postavke pokusa ni rezultate.
 Lovro je zatim izričito odobrio neposredno spajanje PR-a #39 s grane
 `lovro/uredjenje-repozitorija`; iznimka je zabilježena u dodatku ADR-0002 i dnevnoj provjeri.
+
+## Dopuna odjeljaka 4.1 i 4.3 u radu, 2026-11-30
+
+[PDF rada](../../materijali/rad.pdf) zamijenjen je verzijom od 37 stranica. U odjeljku 4.1
+definiran je prostor $\mathcal{H}_2$, apsolutna i relativna pogreška izdvojene su u formule
+te je obrazloženo zašto se $\varepsilon_\infty$ i član vodljivosti izdvajaju. U odjeljku 4.3
+dodano je podrijetlo kvadraturne formule i ograničenje raspona čvorova za tkiva. Ostatak
+rada nije mijenjan.
 
 ## Objava skraćenog PDF-a rada, 2026-11-30
 
