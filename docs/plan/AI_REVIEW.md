@@ -78,6 +78,8 @@ Istoga dana Lovro je odobrio objavu PDF-a rada i ažuriranje README-ja u PR-u #3
 skraćenim PDF-om zabilježen je 2026-11-30 za PR #38 s grane `lovro/skraceni-pdf-rada`.
 Istoga dana Lovro je izričito odobrio neposredno spajanje tehničkog uređenja repozitorija
 u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+Istoga dana odobrio je neposredno spajanje pravila za Sarinu objavu prezentacije u PR-u #43
+s grane `lovro/objava-pravila-prezentacije` kao tehničke promjene.
 `AUTHORIZED_REVIEW_EXCEPTIONS` u `tools/daily_check.py` prepoznaje samo te
 točne parove broja i grane, bez tvrdnje da je postojalo ljudsko odobrenje. Iznimka ne obuhvaća druge PR-ove, pad
 CI-ja ni izravne commitove. Iznimke referentnog projekta ne vrijede ovdje.

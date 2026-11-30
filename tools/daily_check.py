@@ -49,6 +49,7 @@ AUTHORIZED_REVIEW_EXCEPTIONS: frozenset[tuple[int, str]] = frozenset({
     (37, "lovro/objava-pdf-rada"),
     (38, "lovro/skraceni-pdf-rada"),
     (39, "lovro/uredjenje-repozitorija"),
+    (43, "lovro/objava-pravila-prezentacije"),
 })
 # Lovro's scoped authorization, recorded in ADR-0002 on 2026-11-30.
 PRESENTATION_REVIEW_EXCEPTION_FROM = datetime(2026, 11, 30, tzinfo=timezone.utc)

@@ -90,6 +90,7 @@ class FindingsTests(unittest.TestCase):
             (37, "lovro/objava-pdf-rada"),
             (38, "lovro/skraceni-pdf-rada"),
             (39, "lovro/uredjenje-repozitorija"),
+            (43, "lovro/objava-pravila-prezentacije"),
         })
         self.assertEqual(daily.AUTHORIZED_REVIEW_EXCEPTIONS, recorded)
         for number, branch in sorted(recorded):

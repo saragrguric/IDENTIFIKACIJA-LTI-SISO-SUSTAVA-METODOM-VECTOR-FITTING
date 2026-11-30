@@ -117,6 +117,8 @@ u [zapisima eksperimenata](docs/INDEX.md).
   spajanje primjenjuje se na zamjenu skraćenim PDF-om u PR-u #38 s grane
   `lovro/skraceni-pdf-rada`. Lovro je 2026-11-30 izričito odobrio i neposredno spajanje
   tehničkog uređenja repozitorija u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+  Istoga dana odobrio je commit, PR i neposredno spajanje ovog pravila o Sarinoj objavi
+  prezentacije u PR-u #43 s grane `lovro/objava-pravila-prezentacije` kao tehničke promjene.
   To su iznimke samo za navedene parove broja i grane; ostali
   PR-ovi slijede redovno pravilo.
 - **Sarina objava prezentacije bez reviewa (Lovrino ovlaštenje, 2026-11-30).** Sara

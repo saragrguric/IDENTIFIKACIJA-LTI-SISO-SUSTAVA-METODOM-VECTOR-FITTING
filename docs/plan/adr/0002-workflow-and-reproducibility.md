@@ -207,3 +207,13 @@ Spajanje ide kroz PR; CI i ostale provjere moraju proći. Zaštita grane na GitH
 promijenjena ovim zapisom. Dnevna provjera prepoznaje autoricu, datum i potpuni popis
 promijenjenih datoteka; sadržaj pripadajućih tekstualnih izmjena provjerava autorica.
 Ovo bilježi Lovrino ovlaštenje, a ne naknadno ljudsko odobrenje PR-a.
+
+
+## Dodatak 2026-11-30: odobreno spajanje pravila za Sarinu objavu prezentacije
+
+Nakon pripreme pravila Lovro je izričito uputio: „ajde commit pr i merge za to, jer je
+tehnikalija”. Time je odobrio objavu i neposredno spajanje ove tehničke promjene bez
+Sarina pregleda. Iznimka vrijedi samo za PR #43 s grane `lovro/objava-pravila-prezentacije`.
+CI i ostale provjere moraju proći; točan par broja PR-a i grane zabilježen je u dnevnoj
+provjeri i njezinu testu. Ovo ovlaštenje za promjenu pravila zasebno je od prethodno opisane
+iznimke za Sarine objave prezentacije.
