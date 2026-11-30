@@ -101,7 +101,8 @@ u [zapisima eksperimenata](docs/INDEX.md).
   ([ADR-0007](docs/plan/adr/0007-ai-tool-acts-for-its-user-in-git.md)). Samostalan AI pregled
   i odobrenja bot računa dodatna su provjera, a ne odobrenje člana.
   Zaštitu grane treba zasebno provjeriti; lokalne je datoteke ne uključuju. Dnevna provjera
-  neke prekršaje otkriva naknadno. Iznimka vrijedi samo za točan par broja PR-a i grane koji
+  neke prekršaje otkriva naknadno. Osim iznimke za Sarinu objavu prezentacije opisane niže,
+  iznimka vrijedi samo za točan par broja PR-a i grane koji
   korisnik izričito odobri; bilježi se kao datirani dodatak zapisa ADR-0002 i u
   `tools/daily_check.py`, a ne kao tuđe odobrenje. Lovro je 2026-10-28 izričito odobrio
   spajanje bez Sarina pregleda za početni PR #1 s grane `codex/seminar-workflow` i za upis
@@ -116,8 +117,18 @@ u [zapisima eksperimenata](docs/INDEX.md).
   spajanje primjenjuje se na zamjenu skraćenim PDF-om u PR-u #38 s grane
   `lovro/skraceni-pdf-rada`. Lovro je 2026-11-30 izričito odobrio i neposredno spajanje
   tehničkog uređenja repozitorija u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+  Istoga dana odobrio je commit, PR i neposredno spajanje ovog pravila o Sarinoj objavi
+  prezentacije u PR-u #43 s grane `lovro/objava-pravila-prezentacije` kao tehničke promjene.
   To su iznimke samo za navedene parove broja i grane; ostali
   PR-ovi slijede redovno pravilo.
+- **Sarina objava prezentacije bez reviewa (Lovrino ovlaštenje, 2026-11-30).** Sara
+  (`saragrguric`) može PR za dodavanje ili ažuriranje materijali/prezentacija.pdf ili
+  materijali/prezentacija.pptx odmah spojiti u `main`, bez Lovrina pregleda i bez novog
+  traženja odobrenja. U istom PR-u smije uskladiti pripadajuće poveznice i status objave u
+  `README.md`, `materijali/README.md`, `docs/INDEX.md` i `docs/plan/TASKS.md`. Broj PR-a i naziv
+  grane ne moraju biti unaprijed određeni. Iznimka vrijedi i za naknadne objave prezentacije;
+  CI i ostale provjere moraju proći. Ostale promjene slijede redovno pravilo pregleda.
+  Pogledaj dodatak ADR-0002 od 2026-11-30 i provjeru opsega u `tools/daily_check.py`.
 - AI alati rade commit/push, otvaraju, odobravaju i spajaju PR-ove, otvaraju issuee, objavljuju
   preglede/komentare ili šalju poruke samo uz korisnikovo ovlaštenje za tu radnju (ADR-0007). Ovlaštenje ostaje valjano unutar
   dogovorenog opsega; ne traži ga ponovno za već odobrenu radnju. Lokalne promjene koje se mogu

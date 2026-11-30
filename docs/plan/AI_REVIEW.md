@@ -78,9 +78,20 @@ Istoga dana Lovro je odobrio objavu PDF-a rada i ažuriranje README-ja u PR-u #3
 skraćenim PDF-om zabilježen je 2026-11-30 za PR #38 s grane `lovro/skraceni-pdf-rada`.
 Istoga dana Lovro je izričito odobrio neposredno spajanje tehničkog uređenja repozitorija
 u PR-u #39 s grane `lovro/uredjenje-repozitorija`.
+Istoga dana odobrio je neposredno spajanje pravila za Sarinu objavu prezentacije u PR-u #43
+s grane `lovro/objava-pravila-prezentacije` kao tehničke promjene.
 `AUTHORIZED_REVIEW_EXCEPTIONS` u `tools/daily_check.py` prepoznaje samo te
 točne parove broja i grane, bez tvrdnje da je postojalo ljudsko odobrenje. Iznimka ne obuhvaća druge PR-ove, pad
 CI-ja ni izravne commitove. Iznimke referentnog projekta ne vrijede ovdje.
+
+Zasebna iznimka od 2026-11-30 dopušta Sari (`saragrguric`) da objavu ili ažuriranje
+prezentacije odmah spoji bez Lovrina reviewa i novog odobrenja. Ne ovisi o broju PR-a
+ni grani. `tools/daily_check.py` provjerava autoricu, datum i potpunost popisa datoteka:
+PR mora mijenjati materijali/prezentacija.pdf ili materijali/prezentacija.pptx, a ostale
+datoteke smiju biti samo `README.md`, `materijali/README.md`, `docs/INDEX.md` i
+`docs/plan/TASKS.md`. Njihove izmjene moraju se odnositi na poveznice i status objave
+prezentacije; taj sadržaj provjerava autorica. CI i ostale provjere i dalje vrijede.
+Ovlaštenje je zapisano u dodatku ADR-0002, bez tvrdnje da postoji ljudski pregled.
 
 Kada otkrije probleme, dnevna provjera održava jednu prijavu s naslovom
 „Dnevna provjera: main ili otvoreni PR-ovi zahtijevaju pozornost”, oznakama `finding`,
