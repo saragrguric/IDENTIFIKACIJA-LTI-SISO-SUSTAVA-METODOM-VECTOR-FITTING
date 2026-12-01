@@ -28,8 +28,8 @@ model, pripremu tablice i njezina ograničenja.
 
 ## Rad, prezentacija i rezultati
 
-Rad i prezentacija izrađuju se u Overleafu. PDF rada dostupan je u zajedničkoj mapi
-[materijali](materijali/); prezentacija će biti dodana naknadno.
+Rad i prezentacija izrađuju se u Overleafu. PDF rada i prezentacije dostupni su u zajedničkoj mapi
+[materijali](materijali/).
 
 Matematička razrada, implementacija i zapisi eksperimenata dostupni su u repozitoriju:
 
