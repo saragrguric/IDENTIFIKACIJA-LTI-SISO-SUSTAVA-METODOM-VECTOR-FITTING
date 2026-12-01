@@ -1,7 +1,7 @@
 # Dokumentacija projekta
 
 [Uvod i pokretanje](../README.md) · **[Pisani rad (PDF)](../materijali/rad.pdf)** ·
-[Materijali za predaju](../materijali/README.md)
+**[Prezentacija (PDF)](../materijali/prezentacija.pdf)** · [Materijali za predaju](../materijali/README.md)
 
 ## Rezultati i reprodukcija
 
